@@ -20,7 +20,7 @@
   my-venv\Scripts\activate.bat #for windows terminal
   ```
 
-  ```unix
+  ```unix/mac
   source my-venv/Scripts/activate #for unix
   ```
 
